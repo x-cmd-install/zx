@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 45,877 · **Forks**: 1,339 · **Open issues**: 527 · **Contributors**: 75
+- **Stars**: 45,876 · **Forks**: 1,341 · **Open issues**: 527 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 623 · **Open PRs**: 26 · **Closed issues**: 510 · **Open issues**: 17 · **Commits**: 1034
+- **Releases**: 100 · **Merged PRs**: 623 · **Open PRs**: 28 · **Closed issues**: 510 · **Open issues**: 17 · **Commits**: 1034
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 5 | 13 | 0 | 5 | 0 |
-| last60d | 2026-10-01 | 0 | 6 | 25 | 1 | 6 | 6 |
-| 90d | 2026-09-01 | 0 | 6 | 25 | 1 | 6 | 6 |
-| last180d | 2026-06-03 | 0 | 10 | 25 | 3 | 7 | 10 |
-| 360d | 2025-12-05 | 0 | 44 | 25 | 15 | 12 | 44 |
-| last720d | 2024-12-10 | 24 | 343 | 26 | 90 | 13 | 369 |
+| 30d | 2026-11-01 | 0 | 5 | 14 | 0 | 5 | 0 |
+| last60d | 2026-10-02 | 0 | 6 | 27 | 0 | 6 | 6 |
+| 90d | 2026-09-02 | 0 | 6 | 27 | 1 | 6 | 6 |
+| last180d | 2026-06-04 | 0 | 10 | 27 | 3 | 7 | 10 |
+| 360d | 2025-12-06 | 0 | 44 | 27 | 15 | 12 | 44 |
+| last720d | 2024-12-11 | 24 | 343 | 28 | 90 | 13 | 369 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for zx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:41:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:21:26Z._
