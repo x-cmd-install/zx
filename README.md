@@ -59,12 +59,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 11 | 0 | 2 | 0 |
-| last60d | 2026-10-26 | 0 | 5 | 23 | 0 | 6 | 5 |
-| 90d | 2026-09-26 | 0 | 6 | 32 | 1 | 7 | 6 |
-| last180d | 2026-06-28 | 0 | 7 | 32 | 1 | 8 | 7 |
-| 360d | 2025-12-30 | 0 | 42 | 32 | 14 | 11 | 44 |
-| last720d | 2025-01-04 | 23 | 292 | 33 | 56 | 14 | 315 |
+| 30d | 2026-11-26 | 0 | 0 | 11 | 0 | 2 | 0 |
+| last60d | 2026-10-27 | 0 | 5 | 22 | 0 | 6 | 5 |
+| 90d | 2026-09-27 | 0 | 6 | 32 | 1 | 7 | 6 |
+| last180d | 2026-06-29 | 0 | 7 | 32 | 1 | 8 | 7 |
+| 360d | 2025-12-31 | 0 | 42 | 32 | 14 | 11 | 44 |
+| last720d | 2025-01-05 | 23 | 286 | 33 | 56 | 14 | 315 |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for zx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:16:46Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:04:40Z._
